@@ -39,8 +39,9 @@ made from your computer counts the 7 free days.
 
 ## Start on Windows
 
-1. Unzip the download into a folder of its own and open `ScriptBeat.exe`. It
-   opens in your browser.
+1. Unzip the download into a folder of its own, such as `C:\ScriptBeat`, and open
+   `ScriptBeat.exe`. It opens in a window of its own. Keep it off the Desktop and out of
+   Documents: some antivirus programs guard those and ask each time a file changes.
 2. Go to **Settings → This computer**, press **Set up** and then **Install ComfyUI for
    me**. Tick **Audio-Reactive** and press **Install**. This is a large download,
    so give it an hour or so. If it stops, press **Continue installing**.
@@ -120,7 +121,7 @@ No, they are never sent to us. Only services you connect yourself, like RunPod, 
 Yes, it is new and not signed yet. If you downloaded it from this page: on Windows press "More info", then "Run anyway". On a Mac open System Settings, Privacy & Security, and press "Open Anyway".
 
 **Something does not work. Where do I ask?**
-Open an [issue](https://github.com/boredcook77/ScriptBeat/issues), or, if you have bought it, open ScriptBeat on Whop and write to us in **Support**. Say what you pressed and what the screen said. **Render log**, at the top of the window, has the details.
+In ScriptBeat, open **Settings** and press **Write to us** next to Support. It opens our [support chat](https://whop.com/scriptbeat-e98d/support/) on Whop, which asks for a free Whop account. Or open an [issue](https://github.com/boredcook77/ScriptBeat/issues). Say what you pressed and what the screen said. **Render log**, at the top of the window, has the details.
 
 ## Watch films made with it
 
