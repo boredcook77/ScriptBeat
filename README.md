@@ -8,28 +8,7 @@ One year of updates included. Videos made in the free days have a watermark; it 
 
 ### [⬇ Download for Windows](https://github.com/boredcook77/ScriptBeat/releases/latest/download/ScriptBeat.zip)
 ### [⬇ Download for Mac](https://github.com/boredcook77/ScriptBeat/releases/latest/download/ScriptBeat-Mac.zip)
-
-## Watch films made with it
-
-**Audio-Reactive: the picture moves to the beat**
-
-| the horizon refuses to end | Everything Slips Out of Time |
-|---|---|
-| [![the horizon refuses to end](https://i.ytimg.com/vi/ZH68nDXPPyE/maxresdefault.jpg)](https://www.youtube.com/watch?v=ZH68nDXPPyE) | [![Everything Slips Out of Time](https://i.ytimg.com/vi/MLeojcflrQ0/maxresdefault.jpg)](https://www.youtube.com/watch?v=MLeojcflrQ0) |
-| Made from photos | Made from a video clip |
-
-**Cinematic: scenes with people**
-
-| while the city forgot how to breathe | Oops… too late |
-|---|---|
-| [![while the city forgot how to breathe](https://i.ytimg.com/vi/znEKvTp-e6E/maxresdefault.jpg)](https://www.youtube.com/watch?v=znEKvTp-e6E) | [![Oops too late](https://i.ytimg.com/vi/r4ncnc0kdQE/maxresdefault.jpg)](https://www.youtube.com/watch?v=r4ncnc0kdQE) |
-| Looks filmed | Looks drawn |
-
-**Shorts: the same film, upright**
-
-<a href="https://www.youtube.com/shorts/V3ijJDNOJdk"><img src="https://i.ytimg.com/vi/V3ijJDNOJdk/oardefault.jpg" width="200" alt="The Horizon Refuses to End, Short"></a>
-
-Press a picture to watch it on YouTube. Films by m00ds.
+### [▶ Watch films made with it](#watch-films-made-with-it)
 
 ## What it makes
 
@@ -141,7 +120,44 @@ No, they are never sent to us. Only services you connect yourself, like RunPod, 
 Yes, it is new and not signed yet. If you downloaded it from this page: on Windows press "More info", then "Run anyway". On a Mac open System Settings, Privacy & Security, and press "Open Anyway".
 
 **Something does not work. Where do I ask?**
-Open an [issue](https://github.com/boredcook77/ScriptBeat/issues), or write to us on Whop if you have bought it. Say what you pressed and what the screen said. **Render log**, at the top of the window, has the details.
+Open an [issue](https://github.com/boredcook77/ScriptBeat/issues), or, if you have bought it, open ScriptBeat on Whop and write to us in **Support**. Say what you pressed and what the screen said. **Render log**, at the top of the window, has the details.
+
+## Watch films made with it
+
+**ScriptBeat in 33 seconds**
+
+https://github.com/user-attachments/assets/2818aa4d-0de6-4c6a-a107-e1fe0171d47b
+
+**Audio-Reactive: the picture moves to the beat**
+
+| the horizon refuses to end | Everything Slips Out of Time |
+|---|---|
+| [![the horizon refuses to end](https://i.ytimg.com/vi/ZH68nDXPPyE/maxresdefault.jpg)](https://www.youtube.com/watch?v=ZH68nDXPPyE) | [![Everything Slips Out of Time](https://i.ytimg.com/vi/MLeojcflrQ0/maxresdefault.jpg)](https://www.youtube.com/watch?v=MLeojcflrQ0) |
+| Made from photos | Made from a video clip |
+
+| Unsaid, But Understood |
+|---|
+| [![Unsaid, But Understood](https://i.ytimg.com/vi/PdmHepoxWbM/maxresdefault.jpg)](https://www.youtube.com/watch?v=PdmHepoxWbM) |
+| Made with the Audio-Reactive workflow that is now inside ScriptBeat |
+
+**Cinematic: scenes with people**
+
+| while the city forgot how to breathe | Oops… too late |
+|---|---|
+| [![while the city forgot how to breathe](https://i.ytimg.com/vi/znEKvTp-e6E/maxresdefault.jpg)](https://www.youtube.com/watch?v=znEKvTp-e6E) | [![Oops too late](https://i.ytimg.com/vi/r4ncnc0kdQE/maxresdefault.jpg)](https://www.youtube.com/watch?v=r4ncnc0kdQE) |
+| Looks filmed | Looks drawn |
+
+**Shorts: the same film, upright**
+
+<a href="https://www.youtube.com/shorts/V3ijJDNOJdk"><img src="https://i.ytimg.com/vi/V3ijJDNOJdk/oardefault.jpg" width="200" alt="The Horizon Refuses to End, Short"></a>
+
+Press a picture to watch it on YouTube.
+
+**A vlog from a script**
+
+https://github.com/user-attachments/assets/ca3a5781-fba7-4ed6-829a-ffa6d84cec74
+
+Films by m00ds.
 
 ---
 
