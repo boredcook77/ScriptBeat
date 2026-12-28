@@ -4,19 +4,28 @@
 
 **From a song or a script to a finished video.** Desktop software for Windows and Mac.
 Free for 7 days, then one payment. **Launch price $79 until 17 January 2027, then $99.**
-One year of updates included.
+One year of updates included. Videos made in the free days have a watermark; it comes off when you buy.
 
 ### [⬇ Download for Windows](https://github.com/boredcook77/ScriptBeat/releases/latest/download/ScriptBeat.zip)
 ### [⬇ Download for Mac](https://github.com/boredcook77/ScriptBeat/releases/latest/download/ScriptBeat-Mac.zip)
 
 ## Watch films made with it
 
-| Moves to the beat, from photos | A singer and her band | A story with the same people |
-|---|---|---|
-| [![the horizon refuses to end](https://i.ytimg.com/vi/ZH68nDXPPyE/hqdefault.jpg)](https://www.youtube.com/watch?v=ZH68nDXPPyE) | [![Oops too late](https://i.ytimg.com/vi/r4ncnc0kdQE/hqdefault.jpg)](https://www.youtube.com/watch?v=r4ncnc0kdQE) | [![while the city forgot how to breathe](https://i.ytimg.com/vi/znEKvTp-e6E/hqdefault.jpg)](https://www.youtube.com/watch?v=znEKvTp-e6E) |
-| **Audio-Reactive** | **Cinematic** | **Cinematic** |
+**Audio-Reactive: the picture moves to the beat**
 
-Films by m00ds. Press a picture to watch it on YouTube.
+| the horizon refuses to end | Everything Slips Out of Time |
+|---|---|
+| [![the horizon refuses to end](https://i.ytimg.com/vi/ZH68nDXPPyE/maxresdefault.jpg)](https://www.youtube.com/watch?v=ZH68nDXPPyE) | [![Everything Slips Out of Time](https://i.ytimg.com/vi/MLeojcflrQ0/maxresdefault.jpg)](https://www.youtube.com/watch?v=MLeojcflrQ0) |
+| Made from photos | Made from a video clip |
+
+**Cinematic: scenes with people**
+
+| while the city forgot how to breathe | Oops… too late |
+|---|---|
+| [![while the city forgot how to breathe](https://i.ytimg.com/vi/znEKvTp-e6E/maxresdefault.jpg)](https://www.youtube.com/watch?v=znEKvTp-e6E) | [![Oops too late](https://i.ytimg.com/vi/r4ncnc0kdQE/maxresdefault.jpg)](https://www.youtube.com/watch?v=r4ncnc0kdQE) |
+| Looks filmed | Looks drawn |
+
+Press a picture to watch it on YouTube. Films by m00ds.
 
 ## What it makes
 
@@ -75,12 +84,15 @@ The 7 days start with your first finished video of any kind: a full video, a Sho
 or a 3 second try. Downloading or opening ScriptBeat does not start them. After them, press **Buy** in
 ScriptBeat, then type the licence key from your order. One payment, for two of your
 computers. Your projects and videos stay either way. Videos made in the free days
-carry the ScriptBeat logo; when you buy, it comes off those too.
+have a ScriptBeat watermark; when you buy, it comes off those too.
 
 ## Questions
 
 **Can I try it before I pay?**
-Yes. Download it at the top of this page. Everything is open for 7 days, counted from your first finished video; a Short, a Canvas or a 3 second try counts too. If you download it and make nothing, the days do not start. Videos made in those days carry our logo; it comes off them when you buy.
+Yes. Download it at the top of this page. Everything is open for 7 days, counted from your first finished video; a Short, a Canvas or a 3 second try counts too. If you download it and make nothing, the days do not start.
+
+**Is there a watermark?**
+Only in the 7 free days: the ScriptBeat logo, at the bottom left. When you buy, it comes off the videos you made in those days too, with nothing to render again, and new videos never have it. A copy you already uploaded somewhere keeps it, so upload the clean one again.
 
 **What do I get when I buy, and how do I use it?**
 A licence key, shown with your order on Whop. Open ScriptBeat, go to Settings, press "I have bought it" and paste the key. It opens at once. There is nothing new to install.
