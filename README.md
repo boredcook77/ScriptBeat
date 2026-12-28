@@ -67,11 +67,55 @@ ScriptBeat, then type the licence key from your order. One payment, for two of y
 computers. Your projects and videos stay either way. Videos made in the free days
 carry the ScriptBeat logo; when you buy, it comes off those too.
 
-## Something does not work?
+## Questions
 
-Open an [issue](https://github.com/boredcook77/ScriptBeat/issues) and say what
-you pressed and what the screen said. **Render log**, at the top of the window,
-has the details.
+**Can I try it before I pay?**
+Yes. Download it at the top of this page. Everything is open for 7 days, counted from your first finished video. Videos made in those days carry our logo; it comes off them when you buy.
+
+**What do I get when I buy, and how do I use it?**
+A licence key, shown with your order on Whop. Open ScriptBeat, go to Settings, press "I have bought it" and paste the key. It opens at once. There is nothing new to install.
+
+**Is it a subscription?**
+No. You pay once. The price is $79 for the first three weeks and $99 after that.
+
+**What happens after the year of updates?**
+Your copy keeps working.
+
+**How many computers can I use it on?**
+Two of your own. When you change a computer, type the same key on the new one and choose which old one to take off.
+
+**Can my computer run it?**
+It opens on Windows 10 or 11 and on a Mac with an Apple chip. To make videos on your own computer you need Windows and an NVIDIA card with 8 GB of VRAM or more. Without one, rent a card at RunPod or use fal.ai from inside it.
+
+**What can my own graphics card do?**
+With 8 GB of VRAM: videos that move to the beat. Scenes with people, Motion Transfer and changing a person want a 32 GB card, so most people rent one or use fal.ai for those.
+
+**Will I pay for anything else?**
+Not to us. At RunPod, a 2 and a half minute video that moves to the beat cost us $2.50 to $3. At fal.ai, five seconds with people cost about $0.30 (December 2026). You pay them directly. On your own card, only electricity.
+
+**How long does a video take?**
+A song of 2 minutes 18 seconds that moves to the beat took 3 hours on an 8 GB laptop card. One 12 second shot with people took about 7 minutes on a rented RTX 5090.
+
+**Do I need to know ComfyUI or video editing?**
+No. ScriptBeat installs ComfyUI with one button and runs it for you. You look at the shots, change what you want and press Render.
+
+**Does it make the music?**
+No. Bring your own song. You can also make a video from a script, with no song at all.
+
+**Can my characters talk and stay the same?**
+Yes. Give ScriptBeat a picture of your character and it is used in every shot. Lines from your script are spoken, with a voice you describe or a recording you give.
+
+**Can I sell or publish the videos I make?**
+We claim nothing on them. Each AI model has its own licence, explained in the licence file in the download. Read it before you use MiniMax H3: in the EU, the UK, the US and South Korea it needs MiniMax's permission first.
+
+**Do you see my files?**
+No, they are never sent to us. Only services you connect yourself, like RunPod, fal.ai or Gemini, get what they work on. We get a code made from your computer, to count the free days, and your licence key.
+
+**Windows or macOS warns me when I open it. Is that normal?**
+Yes, it is new and not signed yet. If you downloaded it from this page: on Windows press "More info", then "Run anyway". On a Mac open System Settings, Privacy & Security, and press "Open Anyway".
+
+**Something does not work. Where do I ask?**
+Open an [issue](https://github.com/boredcook77/ScriptBeat/issues), or write to us on Whop if you have bought it. Say what you pressed and what the screen said. **Render log**, at the top of the window, has the details.
 
 ---
 
