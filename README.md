@@ -50,7 +50,7 @@ made from your computer counts the 7 free days.
 4. Press **⚡ Try 3 seconds** to see the look, then **▶ Render**.
 
 A 2 minute 18 second song took 3 hours on an 8 GB laptop card. The full guide,
-`GETTING_STARTED.md`, is in the download.
+**Getting started**, is in the download. Double-click it to read it.
 
 **Windows says it protected your PC?** The program is new and not signed yet.
 Press **More info**, then **Run anyway**, if you downloaded it from this page.
@@ -163,4 +163,4 @@ Films by m00ds.
 ---
 
 ScriptBeat runs ComfyUI and models made by other people, each under its own
-licence. `LEGAL.md` in the download explains them.
+licence. The file **Licences** in the download explains them.
